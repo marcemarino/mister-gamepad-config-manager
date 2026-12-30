@@ -1,0 +1,3 @@
+* export-ignore
+gamepad_config_manager.sh -export-ignore
+gamepad_config_loader.sh -export-ignore

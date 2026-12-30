@@ -1,0 +1,20 @@
+
+Esta función de mantenimiento avanzado permite eliminar
+definiciones de joystick o reasignaciones de
+botones/teclas para un CORE seleccionado.
+
+El tipo de archivo .map seleccionado para el CORE elegido
+se eliminará de 'config/inputs' de MiSTer y de los SLOTS
+guardados para todos los GAMEPADS registrados en GCM.
+
+Los SLOTS que solo contengan ese tipo de configuración
+también se eliminarán. Los demás se reorganizarán
+automáticamente.
+
+ATENCIÓN: No se podrán recuperar los LAYOUTS y GAMES
+de los SLOTS eliminados.
+
+El CORE permanecerá en la lista aunque todos sus SLOTS
+sean eliminados. Después del proceso de limpieza,
+podrá crear, modificar o guardar nuevos SLOTS
+para los GAMEPADS y CORES.

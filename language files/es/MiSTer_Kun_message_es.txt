@@ -1,0 +1,3 @@
+         Si puede ver esta ventana correctamente, el tamaño de la
+      fuente es adecuado. Si no puede ver toda la ventana, seleccione
+         un tamaño de fuente menor en la pantalla de selección.
